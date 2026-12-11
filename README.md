@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Mini Tax Automation Assistant
 
-## Getting Started
+A single-page tax deduction calculator built as part of a technical assessment. It compares the standard deduction with itemized deductions for the 2024 tax year.
 
-First, run the development server:
+## Technology Stack
+
+- **Next.js** – React framework for the web application.
+- **React** – Building the user interface.
+- **TypeScript** – Type safety and maintainable code.
+- **Tailwind CSS** – Styling and responsive design.
+- **Git and GitHub** – Version control and source code hosting.
+
+## Setup
+
+**Requirements**
+- Node.js
+- npm
+
+**Installation**
 
 ```bash
+git clone https://github.com/Susanwanjiruu/mini-tax-assistant.git
+cd mini-tax-assistant
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Assumptions
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- The calculator supports the 2024 tax year only.
+- Filing status is Married Filing Jointly.
+- The standard deduction is $29,200.
+- The combined State and Local Tax (SALT) deduction is capped at $10,000.
+- Medical expenses are deductible only to the extent that they exceed 7.5% of AGI.
+- All listed expenses are assumed to be eligible for deduction.
+- The calculator compares the standard deduction with the total itemized deduction and recommends the higher amount.
+- Blank optional expense fields are treated as zero. AGI is required.
+- Only synthetic data is used. No real taxpayer information is collected or stored.
 
-## Learn More
+## AI Usage
 
-To learn more about Next.js, take a look at the following resources:
+AI tools were used as development assistants to help with planning, understanding requirements, and troubleshooting. All generated suggestions and code are reviewed and tested before use.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Live Application
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Not yet deployed.
