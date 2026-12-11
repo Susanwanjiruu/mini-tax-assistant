@@ -1,5 +1,5 @@
 
-interface DeductionInputs {
+export interface DeductionInputs {
   agi: number;
   mortgageInterest: number;
   propertyTaxes: number;
@@ -8,7 +8,7 @@ interface DeductionInputs {
   medicalExpenses: number;
 }
 
-interface DeductionBreakdown {
+export interface DeductionBreakdown {
   // Deduction totals
   standardDeduction: number;
   itemizedDeduction: number;
@@ -52,7 +52,9 @@ export function calculateDeductions(
 
   // Compare standard and itemized deductions
   const recommendedDeduction =
-    itemizedDeduction > STANDARD_DEDUCTION ? "itemized" : "standard";
+    itemizedDeduction > STANDARD_DEDUCTION
+      ? "itemized"
+      : "standard";
 
   const difference = Math.abs(
     itemizedDeduction - STANDARD_DEDUCTION
