@@ -45,4 +45,4 @@ AI tools were used as development assistants to help with planning, understandin
 
 ## Live Application
 
-Not yet deployed.
+[Mini Tax Assistant](https://mini-tax-assistant.vercel.app/)
